@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+	<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+	<title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+	<!-- Styles -->
+	<link rel="stylesheet" href="/styles/global.css">
+	<link rel="stylesheet" href="/styles/navbar.css">
+	<link rel="stylesheet" href="/styles/sidemenu.css">
+</head>
+<body>
+	<header>
+		<img src="./images/logo.svg" alt="logo">
+		<div class="navbar">
+			<div class="nav drop close">
+				<p>Features</p>
+				<svg class="down" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 1 4 4 4-4"/>
+				</svg>
+				<svg class="up" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 5 4-4 4 4"/>
+				</svg>
+				<div class="menu">
+					<div class="submenu">
+						<img src="./images/icon-todo.svg" alt="todo">
+						<p>Todo List</p>
+					</div>
+					<div class="submenu">
+						<img src="./images/icon-calendar.svg" alt="calendar">
+						<p>Calendar</p>
+					</div>
+					<div class="submenu">
+						<img src="./images/icon-reminders.svg" alt="re">
+						<p>Reminders</p>
+					</div>
+					<div class="submenu">
+						<img src="./images/icon-planning.svg" alt="calendar">
+						<p>Planning</p>
+					</div>
+				</div>
+			</div>
+			<div class="nav drop close">
+				<p>Company</p>
+				<svg class="down" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 1 4 4 4-4"/>
+				</svg>
+				<svg class="up" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 5 4-4 4 4"/>
+				</svg>
+				<div class="menu">
+					<div class="submenu">History</div>
+					<div class="submenu">Our Team</div>
+					<div class="submenu">Blog</div>
+				</div>
+			</div>
+			<div class="nav">Careers</div>
+			<div class="nav">About</div>
+			<div class="account">
+				<button>Login</button>
+				<button>Register</button>
+			</div>
+		</div>
+		<img src="./images/icon-menu.svg" alt="menu" class="open-menu">
+	</header>
+	<main>
+		<div class="content">
+			<section>
+				<h1>Make remote work</h1>
+				<p class="overview">
+					Get your team in sync, no matter your location. Streamline processes, 
+					create team rituals, and watch productivity soar.
+				</p>
+				<button>Learn more</button>
+			</section>
+			<div class="clients">
+				<img src="./images/client-databiz.svg" alt="databiz">
+				<img src="./images/client-audiophile.svg" alt="audiophile">
+				<img src="./images/client-meet.svg" alt="meet">
+				<img src="./images/client-maker.svg" alt="marker">
+			</div>
+		</div>
+		<img src="./images/image-hero-desktop.png" alt="hero" class="hero large">
+		<img src="./images/image-hero-mobile.png" alt="hero" class="hero small">
+	</main>
+	<div class="sidemenu">
+		<div class="close-menu">
+			<img src="./images/icon-close-menu.svg" alt="close" class="close-icon">
+		</div>
+		<div class="nav expandable close">
+			<div class="wrapper">
+				<p>Features</p>
+				<svg class="down" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 1 4 4 4-4"/>
+				</svg>
+				<svg class="up" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 5 4-4 4 4"/>
+				</svg>
+			</div>
+			<div class="menu">
+				<div class="submenu">
+					<img src="./images/icon-todo.svg" alt="todo">
+					<p>Todo List</p>
+				</div>
+				<div class="submenu">
+					<img src="./images/icon-calendar.svg" alt="calendar">
+					<p>Calendar</p>
+				</div>
+				<div class="submenu">
+					<img src="./images/icon-reminders.svg" alt="re">
+					<p>Reminders</p>
+				</div>
+				<div class="submenu">
+					<img src="./images/icon-planning.svg" alt="calendar">
+					<p>Planning</p>
+				</div>
+			</div>
+		</div>
+		<div class="nav expandable close">
+			<div class="wrapper">
+				<p>Company</p>
+				<svg class="down" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 1 4 4 4-4"/>
+				</svg>
+				<svg class="up" width="10" height="6" xmlns="http://www.w3.org/2000/svg">
+					<path stroke="currentColor" stroke-width="1.5" fill="none" d="m1 5 4-4 4 4"/>
+				</svg>
+			</div>
+			<div class="menu">
+				<div class="submenu">History</div>
+				<div class="submenu">Our Team</div>
+				<div class="submenu">Blog</div>
+			</div>
+		</div>
+		<div class="nav">Careers</div>
+		<div class="nav">About</div>
+		<div class="account">
+			<button>Login</button>
+			<button>Register</button>
+		</div>
+	</div>
+	<div class="overlay"></div>
+	<script src="index.js"></script>
+</body>
+</html>

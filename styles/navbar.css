@@ -1,0 +1,84 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex: 1;
+}
+
+.drop {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.drop::after { /* Nav Wrapper */
+    content: '';
+    position: absolute;
+    inset: 0;
+    height: calc(100% + 20px);
+    z-index: 10;
+}
+
+.drop.close::after {
+    pointer-events: none;
+}
+
+.drop.open::after {
+    pointer-events: all;
+}
+
+.drop svg {
+    width: 10px;
+    object-fit: contain;
+}
+
+.drop.close .up {
+    display: none;
+}
+
+.drop.open .down {
+    display: none;
+}
+
+.drop.close .menu {
+    display: none;
+}
+
+.drop.open .menu {
+    display: block;
+}
+
+.navbar .menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 28px;
+    border-radius: 12px;
+    cursor: context-menu;
+    background-color: white;
+    box-shadow: 8px 8px 2rem hsla(0, 0%, 8%, .1);
+    animation: horizontal-slide 200ms ease-in forwards;
+}
+
+.navbar .account {
+    margin-left: auto;
+}
+
+.navbar .account button:last-child {
+    margin-left: 18px;
+}
+
+/* Animations */
+@keyframes horizontal-slide {
+    from { transform: translate(-50%, 0); }
+    to { transform: translate(-50%, 20px); }
+}
+
+/* Media Queries */
+@media screen and (max-width: 1000px) {
+    .navbar {
+        display: none;
+    }
+}

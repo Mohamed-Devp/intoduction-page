@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    /* Colors */
+    --gray-50: hsl(0, 0%, 98%);
+    --gray-500: hsl(0, 0%, 41%);
+    --gray-950: hsl(0, 0%, 8%);
+
+    /* Fonts */
+    --primary-font: "Epilogue";
+
+    /* Font Weights */
+    --medium: 500;
+    --bold: 700;
+}
+
+* { /* Shared styles */
+    margin: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    font-family: var(--primary-font);
+    background-color: var(--gray-50);
+}
+
+/* Header Section Styles */
+header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 4rem;
+    padding: 28px 3rem;
+}
+
+.nav {
+    font-size: 1rem;
+    font-weight: var(--medium);
+    color: var(--gray-500);
+    cursor: pointer;
+    transition: color 200ms ease-in;
+}
+
+.nav:hover {
+    color: var(--gray-950);
+}
+
+.submenu {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: var(--medium);
+    white-space: nowrap;
+    cursor: pointer;
+    color: var(--gray-500);
+    transition: color 200ms ease-in;
+}
+
+.submenu:hover {
+    color: var(--gray-950);
+}
+
+.account button {
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-family: var(--primary-font);
+    font-size: 1rem;
+    font-weight: var(--medium);
+    color: var(--gray-500);
+    background-color: transparent;
+    cursor: pointer;
+    transition: all .2s ease-in;
+}
+
+.account button:hover {
+    color: var(--gray-950);
+    border-color: var(--gray-950);
+}
+
+.account button:last-child {
+    margin-left: 18px;
+    border: 2px solid var(--gray-500);
+}
+
+.open-menu {
+    display: none;
+    margin-left: auto;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+/* Main Section Styles */
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    width: clamp(1100px, 80vw, 1300px);
+    padding: 3rem 0;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    width: 525px;
+    order: 1;
+}
+
+.hero {
+    height: auto;
+    object-fit: contain;
+    order: 2;
+}
+
+.hero.large {
+    width: 500px;
+}
+
+.hero.small {
+    display: none;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    flex: 1;
+    gap: 3rem;
+}
+
+h1 {
+    font-size: 5rem;
+}
+
+.overview {
+    width: 90%;
+    font-size: 18px;
+    font-weight: var(--medium);
+    line-height: 160%;
+    color: var(--gray-500);
+}
+
+section button {
+    padding: 18px 2rem;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: var(--bold);
+    border: 2px solid transparent;
+    color: white;
+    background-color: var(--gray-950);
+    cursor: pointer;
+    transition: all .2s ease-in;
+}
+
+section button:hover {
+    color: var(--gray-950);
+    border-color: var(--gray-950);
+    background-color: white;
+}
+
+.clients {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Media Queries */
+@media screen and (max-width: 1200px) {
+    body {
+        padding-bottom: 3rem;
+    }
+
+    main {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        width: min(800px, 100vw);
+        padding: 0;
+    }
+
+    .content {
+        width: 100%;
+        padding: 0 2rem;
+        order: 2;
+    }
+
+    section {
+        justify-content: flex-start;
+        align-items: center;
+        text-align: center;
+        flex: 0;
+        gap: 2rem;
+        padding: 3rem 0;
+    }
+
+    .hero {
+        order: 1;
+    }
+
+    .hero.large {
+        display: none;
+    }
+
+    .hero.small {
+        display: block;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .open-menu {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        padding: 28px 1rem;
+    }
+
+    h1 {
+        font-size: min(9vw, 5rem);
+    }
+
+    .clients img {
+        width: min(20vw, 120px);
+        object-fit: contain;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .content {
+        padding: 0 10px;
+    }
+
+    section {
+        gap: 24px;
+    }
+
+    .overview {
+        font-size: 1rem;
+    }
+
+    section button {
+        padding: 1rem 28px;
+    }
+}
